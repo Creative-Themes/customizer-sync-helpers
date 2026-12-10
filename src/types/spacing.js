@@ -61,6 +61,12 @@ export const prepareSpacingValueFor = (value, variableDescriptor, device) => {
     )
   }
 
+  if (
+    value.values.every((side) => side.value === '' || side.value === 'auto')
+  ) {
+    return 'CT_CSS_SKIP_RULE'
+  }
+
   let emptyValue = 0
 
   if (Object.keys(variableDescriptor).includes('emptyValue')) {
