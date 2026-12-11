@@ -4,8 +4,8 @@ module.exports = {
   useTabs: false,
   semi: false,
   singleQuote: true,
-  // trailingComma: 'none',
-  jsxBracketSameLine: true
+  trailingComma: 'es5',
+  bracketSameLine: true
 };
 
 

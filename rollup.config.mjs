@@ -3,7 +3,9 @@ import commonjs from '@rollup/plugin-commonjs'
 import external from 'rollup-plugin-peer-deps-external'
 import { nodeResolve } from '@rollup/plugin-node-resolve'
 
-import pkg from './package.json'
+import { createRequire } from 'node:module'
+
+const pkg = createRequire(import.meta.url)('./package.json')
 
 export default [
   {
